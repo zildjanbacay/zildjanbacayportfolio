@@ -1,0 +1,1 @@
+(function(){const y=document.getElementById('copyright-year');if(y)y.textContent=new Date().getFullYear();const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');obs.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('section,.card').forEach(el=>{el.classList.add('reveal');obs.observe(el)});})();
